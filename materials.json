@@ -1,22 +1,13 @@
 {
   "Nylon 12 white V1 1.0": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLP12W01"
       },
       "created": "2026-01-15T14:47:04.922",
-      "description": "",
       "id": "{01aaed6d-f349-4991-a601-39d64964c487}",
       "last_modified": "2026-01-15T14:47:04.922",
-      "name": "Nylon 12 white V1 1.0",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "Nylon 12 white V1 1.0"
     },
     "public_fields": {
       "categories": [
@@ -180,23 +171,14 @@
     }
   },
   "Nylon 11 CF V1": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLP11C01"
       },
       "created": "2026-01-15T14:40:17.287",
-      "description": "",
       "id": "{1057c51d-1089-402c-a9ce-837af60eebb8}",
       "last_modified": "2026-01-15T14:40:17.287",
-      "name": "Nylon 11 CF V1",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "Nylon 11 CF V1"
     },
     "public_fields": {
       "categories": [
@@ -330,23 +312,14 @@
     }
   },
   "Nylon 12 V1 2.2": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLP12G01"
       },
       "created": "2026-01-15T14:45:34.624",
-      "description": "",
       "id": "{46bc0d01-d964-4497-ba05-6a5485a10868}",
       "last_modified": "2026-01-15T14:45:34.624",
-      "name": "Nylon 12 V1 2.2",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "Nylon 12 V1 2.2"
     },
     "public_fields": {
       "categories": [
@@ -500,23 +473,14 @@
     }
   },
   "PP v1": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLPLPG01"
       },
       "created": "2026-01-15T14:47:37.490",
-      "description": "",
       "id": "{51555a6a-a144-401d-9237-88ab5dd24557}",
       "last_modified": "2026-01-15T14:47:37.490",
-      "name": "PP v1",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "PP v1"
     },
     "public_fields": {
       "categories": [
@@ -681,26 +645,14 @@
     }
   },
   "Nylon 11 V1 2.1": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLP11B01"
       },
-      "cardTags": [
-        "new"
-      ],
       "created": "2026-01-15T14:42:55.975",
-      "description": "",
       "id": "{835a4a39-9e9d-4e96-8de4-f2bdac7b2562}",
       "last_modified": "2026-01-15T14:42:55.975",
-      "name": "Nylon 11 V1 2.1",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "Nylon 11 V1 2.1"
     },
     "public_fields": {
       "categories": [
@@ -869,26 +821,14 @@
     }
   },
   "TPU 90A V1 2.1": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLTP9G01"
       },
-      "cardTags": [
-        "new"
-      ],
       "created": "2026-01-15T14:47:54.022",
-      "description": "",
       "id": "{a76b4dd9-eb50-4088-9c56-b6e30327398e}",
       "last_modified": "2026-01-15T14:47:54.022",
-      "name": "TPU 90A V1 2.1",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "TPU 90A V1 2.1"
     },
     "public_fields": {
       "categories": [
@@ -1051,23 +991,14 @@
     }
   },
   "Nylon 12 tough v1 1.1": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLP12T01"
       },
       "created": "2026-01-15T14:44:29.621",
-      "description": "",
       "id": "{b4b2cae8-ba64-44a5-87a6-2f7576da6a8a}",
       "last_modified": "2026-01-15T14:44:29.621",
-      "name": "Nylon 12 tough v1 1.1",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "Nylon 12 tough v1 1.1"
     },
     "public_fields": {
       "categories": [
@@ -2833,23 +2764,14 @@
     }
   },
   "Nylon 12 GF V1 2.1": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLP12B01"
       },
       "created": "2026-01-15T14:43:52.740",
-      "description": "",
       "id": "{cfc4f5e3-a7a8-44d5-b8c8-1f9e10134834}",
       "last_modified": "2026-01-15T14:43:52.740",
-      "name": "Nylon 12 GF V1 2.1",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "Nylon 12 GF V1 2.1"
     },
     "public_fields": {
       "categories": [
@@ -2983,23 +2905,14 @@
     }
   },
   "Nylon 12 V1 4.1": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLP12G01"
       },
       "created": "2026-01-15T14:45:55.389",
-      "description": "",
       "id": "{d80f1eeb-2c40-489d-bf32-642f3b223352}",
       "last_modified": "2026-01-15T14:45:55.389",
-      "name": "Nylon 12 V1 4.1",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "Nylon 12 V1 4.1"
     },
     "public_fields": {
       "categories": [
@@ -3153,26 +3066,14 @@
     }
   },
   "Nylon 12 white v1 1.1": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLP12W01"
       },
-      "cardTags": [
-        "new"
-      ],
       "created": "2026-01-15T14:46:21.008",
-      "description": "",
       "id": "{dc1e4536-cea9-4169-9838-c38537b429ce}",
       "last_modified": "2026-01-15T14:46:21.008",
-      "name": "Nylon 12 white v1 1.1",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "Nylon 12 white v1 1.1"
     },
     "public_fields": {
       "categories": [
@@ -3336,26 +3237,14 @@
     }
   },
   "Nylon 12 V1 5.3": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLP12G01"
       },
-      "cardTags": [
-        "new"
-      ],
       "created": "2026-01-15T14:45:11.616",
-      "description": "",
       "id": "{dc51393f-ce98-4a49-bd32-ece69409193d}",
       "last_modified": "2026-01-15T14:45:11.616",
-      "name": "Nylon 12 V1 5.3",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "Nylon 12 V1 5.3"
     },
     "public_fields": {
       "categories": [
@@ -5145,23 +5034,14 @@
     }
   },
   "TPU 90A V1 1.1": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLTP9G01"
       },
       "created": "2026-01-15T14:48:12.171",
-      "description": "",
       "id": "{e85f9dce-64ff-4449-8324-0a0c34ee138a}",
       "last_modified": "2026-01-15T14:48:12.171",
-      "name": "TPU 90A V1 1.1",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "TPU 90A V1 1.1"
     },
     "public_fields": {
       "categories": [
@@ -5315,23 +5195,14 @@
     }
   },
   "Nylon 11 V1 1.2": {
-    "algorithm_profiles": [],
     "metadata": {
       "base_material_identifier": {
-        "layer_thickness_mm": 0.11,
-        "machine_type_id": "FS30-1-0",
-        "required_capabilities": [],
         "versioned_material_code": "FLP11B01"
       },
       "created": "2026-01-15T14:43:23.377",
-      "description": "",
       "id": "{fe48f8d7-1cc1-4a2c-bf97-d7746bdd01df}",
       "last_modified": "2026-01-15T14:43:23.377",
-      "name": "Nylon 11 V1 1.2",
-      "requires_revalidation": false,
-      "schema_version": 3,
-      "source": 2,
-      "version": 0
+      "name": "Nylon 11 V1 1.2"
     },
     "public_fields": {
       "categories": [

@@ -98,6 +98,28 @@ export default () => {
           </tbody>
         )}
       </table>
+      <div>
+        <i>The following fields are ignored as they never change</i>
+        <ul>
+          <li>algorithm_profiles</li>
+          <li>metadata.base_material_identifier.layer_thickness_mm</li>
+          <li>metadata.base_material_identifier.machine_type_id</li>
+          <li>metadata.base_material_identifier.required_capabilities</li>
+          <li>metadata.cardTags</li>
+          <li>metadata.description</li>
+          <li>metadata.requires_revalidation</li>
+          <li>metadata.schema_version</li>
+          <li>metadata.source</li>
+          <li>metadata.version</li>
+          <li>
+            public_fields.categories.Core_Scene.layer_thickness.layer_thickness_mm
+          </li>
+          <li>public_fields.categories.Core_Scene.open_material_enabled</li>
+          <li>
+            public_fields.categories.Material_Fuse_Family_Print.precoat_thickness_mm
+          </li>
+        </ul>
+      </div>
     </div>
   );
 };
